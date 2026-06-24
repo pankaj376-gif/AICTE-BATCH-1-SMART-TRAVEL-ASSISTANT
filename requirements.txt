@@ -1,4 +1,4 @@
-Python                       3.12.0 (64-bit)
+Python                       3.12.0 (64-bits)
 google-genai                 2.8.0
 streamlit                    1.58.0
 pillow                       12.2.0
