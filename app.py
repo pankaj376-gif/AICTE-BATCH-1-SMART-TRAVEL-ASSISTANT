@@ -37,6 +37,7 @@ def get_travel_response(input_prompt):
             model="models/gemini-2.5-flash", 
             contents=[input_prompt]
         )
+        
         return response.text
     
     except APIError as e:
