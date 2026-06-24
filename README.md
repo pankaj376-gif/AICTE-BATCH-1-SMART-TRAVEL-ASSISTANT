@@ -109,18 +109,15 @@ The web portal will automatically initialize inside your default browser window 
 
 ## 👨‍💻 Author
 
-**MD JAVEED KHAN**
+**pankaj sharma**
 
 Computer Science and Engineering Student  
 Machine Learning & AI Enthusiast
 
-Portfolio  
-https://mdjaveedkhan.me
-
 LinkedIn  
-https://linkedin.com/in/mdjaveedkhan
+https://linkedin.com/in/pankajsharma
 
 Email  
-mdjaveed1802@gmail.com
+pankaj376sharma@gmail.com
 
-© 2026 Md Javeed Khan
+© 2026 pankaj sharma
